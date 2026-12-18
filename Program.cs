@@ -16,7 +16,7 @@ namespace BallsSort
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new GameForm());
+            Application.Run(new StartForm());
         }
     }
 }

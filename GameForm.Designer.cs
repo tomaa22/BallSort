@@ -128,7 +128,7 @@
             // 
             this.labelSteps.AutoSize = true;
             this.labelSteps.Font = new System.Drawing.Font("Modern No. 20", 25.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelSteps.Location = new System.Drawing.Point(698, 62);
+            this.labelSteps.Location = new System.Drawing.Point(659, 61);
             this.labelSteps.Name = "labelSteps";
             this.labelSteps.Size = new System.Drawing.Size(332, 45);
             this.labelSteps.TabIndex = 0;
@@ -140,7 +140,7 @@
             this.panelWin.Controls.Add(this.buttonNewGame);
             this.panelWin.Controls.Add(this.buttonMenu);
             this.panelWin.Controls.Add(this.pictureBoxWin);
-            this.panelWin.Location = new System.Drawing.Point(1068, 19);
+            this.panelWin.Location = new System.Drawing.Point(300, 149);
             this.panelWin.Name = "panelWin";
             this.panelWin.Size = new System.Drawing.Size(561, 450);
             this.panelWin.TabIndex = 4;
@@ -193,6 +193,7 @@
             // 
             this.dataGridViewTubes.AllowUserToAddRows = false;
             this.dataGridViewTubes.AllowUserToDeleteRows = false;
+            this.dataGridViewTubes.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.dataGridViewTubes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridViewTubes.ColumnHeadersVisible = false;
             this.dataGridViewTubes.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
@@ -201,14 +202,14 @@
             this.Column3,
             this.Column4,
             this.Column5});
-            this.dataGridViewTubes.Location = new System.Drawing.Point(173, 164);
+            this.dataGridViewTubes.Location = new System.Drawing.Point(205, 164);
             this.dataGridViewTubes.Name = "dataGridViewTubes";
             this.dataGridViewTubes.ReadOnly = true;
             this.dataGridViewTubes.RowHeadersVisible = false;
             this.dataGridViewTubes.RowHeadersWidth = 51;
             this.dataGridViewTubes.RowTemplate.Height = 80;
             this.dataGridViewTubes.ScrollBars = System.Windows.Forms.ScrollBars.None;
-            this.dataGridViewTubes.Size = new System.Drawing.Size(728, 413);
+            this.dataGridViewTubes.Size = new System.Drawing.Size(716, 405);
             this.dataGridViewTubes.TabIndex = 5;
             this.dataGridViewTubes.AutoSizeRowsModeChanged += new System.Windows.Forms.DataGridViewAutoSizeModeEventHandler(this.dataGridViewTubes_AutoSizeRowsModeChanged);
             this.dataGridViewTubes.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellDoubleClick);
@@ -263,13 +264,14 @@
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.ClientSize = new System.Drawing.Size(1115, 706);
-            this.Controls.Add(this.dataGridViewTubes);
             this.Controls.Add(this.panelWin);
+            this.Controls.Add(this.dataGridViewTubes);
             this.Controls.Add(this.labelSteps);
             this.Controls.Add(this.menuGame);
             this.MainMenuStrip = this.menuGame;
             this.Name = "GameForm";
             this.Text = "game";
+            this.Load += new System.EventHandler(this.GameForm_Load);
             this.menuGame.ResumeLayout(false);
             this.menuGame.PerformLayout();
             this.panelWin.ResumeLayout(false);

@@ -45,5 +45,10 @@ namespace BallsSort
         {
 
         }
+
+        private void GameForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
