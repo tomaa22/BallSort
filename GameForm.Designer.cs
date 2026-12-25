@@ -45,11 +45,11 @@
             this.buttonMenu = new System.Windows.Forms.Button();
             this.pictureBoxWin = new System.Windows.Forms.PictureBox();
             this.dataGridViewTubes = new System.Windows.Forms.DataGridView();
-            this.Column1 = new System.Windows.Forms.DataGridViewImageColumn();
-            this.Column2 = new System.Windows.Forms.DataGridViewImageColumn();
-            this.Column3 = new System.Windows.Forms.DataGridViewImageColumn();
-            this.Column4 = new System.Windows.Forms.DataGridViewImageColumn();
-            this.Column5 = new System.Windows.Forms.DataGridViewImageColumn();
+            this.TubeA = new System.Windows.Forms.DataGridViewImageColumn();
+            this.None1 = new System.Windows.Forms.DataGridViewImageColumn();
+            this.TubeB = new System.Windows.Forms.DataGridViewImageColumn();
+            this.None2 = new System.Windows.Forms.DataGridViewImageColumn();
+            this.TubeC = new System.Windows.Forms.DataGridViewImageColumn();
             this.menuGame.SuspendLayout();
             this.panelWin.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxWin)).BeginInit();
@@ -65,7 +65,7 @@
             this.назадToolStripMenuItem});
             this.menuGame.Location = new System.Drawing.Point(0, 0);
             this.menuGame.Name = "menuGame";
-            this.menuGame.Size = new System.Drawing.Size(1115, 28);
+            this.menuGame.Size = new System.Drawing.Size(1115, 30);
             this.menuGame.TabIndex = 0;
             // 
             // играToolStripMenuItem
@@ -75,7 +75,7 @@
             this.выходToolStripMenuItem,
             this.правилаToolStripMenuItem});
             this.играToolStripMenuItem.Name = "играToolStripMenuItem";
-            this.играToolStripMenuItem.Size = new System.Drawing.Size(57, 24);
+            this.играToolStripMenuItem.Size = new System.Drawing.Size(57, 26);
             this.играToolStripMenuItem.Text = "Игра";
             // 
             // новаяИграToolStripMenuItem
@@ -83,39 +83,43 @@
             this.новаяИграToolStripMenuItem.Name = "новаяИграToolStripMenuItem";
             this.новаяИграToolStripMenuItem.Size = new System.Drawing.Size(172, 26);
             this.новаяИграToolStripMenuItem.Text = "Новая игра";
+            this.новаяИграToolStripMenuItem.Click += new System.EventHandler(this.новаяИграToolStripMenuItem_Click);
             // 
             // выходToolStripMenuItem
             // 
             this.выходToolStripMenuItem.Name = "выходToolStripMenuItem";
             this.выходToolStripMenuItem.Size = new System.Drawing.Size(172, 26);
             this.выходToolStripMenuItem.Text = "Выход";
+            this.выходToolStripMenuItem.Click += new System.EventHandler(this.выходToolStripMenuItem_Click);
             // 
             // правилаToolStripMenuItem
             // 
             this.правилаToolStripMenuItem.Name = "правилаToolStripMenuItem";
             this.правилаToolStripMenuItem.Size = new System.Drawing.Size(172, 26);
             this.правилаToolStripMenuItem.Text = "Правила";
+            this.правилаToolStripMenuItem.Click += new System.EventHandler(this.правилаToolStripMenuItem_Click);
             // 
             // сохранитьToolStripMenuItem
             // 
             this.сохранитьToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.сохранитьТекщийПроцессToolStripMenuItem});
             this.сохранитьToolStripMenuItem.Name = "сохранитьToolStripMenuItem";
-            this.сохранитьToolStripMenuItem.Size = new System.Drawing.Size(97, 24);
+            this.сохранитьToolStripMenuItem.Size = new System.Drawing.Size(97, 26);
             this.сохранитьToolStripMenuItem.Text = "Сохранить";
             // 
             // сохранитьТекщийПроцессToolStripMenuItem
             // 
             this.сохранитьТекщийПроцессToolStripMenuItem.Name = "сохранитьТекщийПроцессToolStripMenuItem";
-            this.сохранитьТекщийПроцессToolStripMenuItem.Size = new System.Drawing.Size(283, 26);
-            this.сохранитьТекщийПроцессToolStripMenuItem.Text = "Сохранить текщий процесс";
+            this.сохранитьТекщийПроцессToolStripMenuItem.Size = new System.Drawing.Size(290, 26);
+            this.сохранитьТекщийПроцессToolStripMenuItem.Text = "Сохранить текущий процесс";
+            this.сохранитьТекщийПроцессToolStripMenuItem.Click += new System.EventHandler(this.сохранитьТекщийПроцессToolStripMenuItem_Click);
             // 
             // назадToolStripMenuItem
             // 
             this.назадToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.вернутьсяВГлавноеМенюToolStripMenuItem});
             this.назадToolStripMenuItem.Name = "назадToolStripMenuItem";
-            this.назадToolStripMenuItem.Size = new System.Drawing.Size(65, 24);
+            this.назадToolStripMenuItem.Size = new System.Drawing.Size(65, 26);
             this.назадToolStripMenuItem.Text = "Назад";
             // 
             // вернутьсяВГлавноеМенюToolStripMenuItem
@@ -123,6 +127,7 @@
             this.вернутьсяВГлавноеМенюToolStripMenuItem.Name = "вернутьсяВГлавноеМенюToolStripMenuItem";
             this.вернутьсяВГлавноеМенюToolStripMenuItem.Size = new System.Drawing.Size(279, 26);
             this.вернутьсяВГлавноеМенюToolStripMenuItem.Text = "Вернуться в главное меню";
+            this.вернутьсяВГлавноеМенюToolStripMenuItem.Click += new System.EventHandler(this.вернутьсяВГлавноеМенюToolStripMenuItem_Click);
             // 
             // labelSteps
             // 
@@ -140,7 +145,7 @@
             this.panelWin.Controls.Add(this.buttonNewGame);
             this.panelWin.Controls.Add(this.buttonMenu);
             this.panelWin.Controls.Add(this.pictureBoxWin);
-            this.panelWin.Location = new System.Drawing.Point(300, 149);
+            this.panelWin.Location = new System.Drawing.Point(285, 127);
             this.panelWin.Name = "panelWin";
             this.panelWin.Size = new System.Drawing.Size(561, 450);
             this.panelWin.TabIndex = 4;
@@ -167,6 +172,7 @@
             this.buttonNewGame.TabIndex = 2;
             this.buttonNewGame.Text = "новая игра";
             this.buttonNewGame.UseVisualStyleBackColor = false;
+            this.buttonNewGame.Click += new System.EventHandler(this.buttonNewGame_Click);
             // 
             // buttonMenu
             // 
@@ -178,6 +184,7 @@
             this.buttonMenu.TabIndex = 1;
             this.buttonMenu.Text = "в меню";
             this.buttonMenu.UseVisualStyleBackColor = false;
+            this.buttonMenu.Click += new System.EventHandler(this.buttonMenu_Click);
             // 
             // pictureBoxWin
             // 
@@ -193,16 +200,18 @@
             // 
             this.dataGridViewTubes.AllowUserToAddRows = false;
             this.dataGridViewTubes.AllowUserToDeleteRows = false;
-            this.dataGridViewTubes.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.dataGridViewTubes.AllowUserToResizeColumns = false;
+            this.dataGridViewTubes.AllowUserToResizeRows = false;
+            this.dataGridViewTubes.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.dataGridViewTubes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridViewTubes.ColumnHeadersVisible = false;
             this.dataGridViewTubes.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.Column1,
-            this.Column2,
-            this.Column3,
-            this.Column4,
-            this.Column5});
-            this.dataGridViewTubes.Location = new System.Drawing.Point(205, 164);
+            this.TubeA,
+            this.None1,
+            this.TubeB,
+            this.None2,
+            this.TubeC});
+            this.dataGridViewTubes.Location = new System.Drawing.Point(203, 159);
             this.dataGridViewTubes.Name = "dataGridViewTubes";
             this.dataGridViewTubes.ReadOnly = true;
             this.dataGridViewTubes.RowHeadersVisible = false;
@@ -211,51 +220,50 @@
             this.dataGridViewTubes.ScrollBars = System.Windows.Forms.ScrollBars.None;
             this.dataGridViewTubes.Size = new System.Drawing.Size(716, 405);
             this.dataGridViewTubes.TabIndex = 5;
-            this.dataGridViewTubes.AutoSizeRowsModeChanged += new System.Windows.Forms.DataGridViewAutoSizeModeEventHandler(this.dataGridViewTubes_AutoSizeRowsModeChanged);
-            this.dataGridViewTubes.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellDoubleClick);
+            this.dataGridViewTubes.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewTubes_CellClick);
             // 
-            // Column1
+            // TubeA
             // 
-            this.Column1.HeaderText = "Column1";
-            this.Column1.ImageLayout = System.Windows.Forms.DataGridViewImageCellLayout.Zoom;
-            this.Column1.MinimumWidth = 6;
-            this.Column1.Name = "Column1";
-            this.Column1.ReadOnly = true;
-            this.Column1.Width = 150;
+            this.TubeA.HeaderText = "Column1";
+            this.TubeA.ImageLayout = System.Windows.Forms.DataGridViewImageCellLayout.Zoom;
+            this.TubeA.MinimumWidth = 6;
+            this.TubeA.Name = "TubeA";
+            this.TubeA.ReadOnly = true;
+            this.TubeA.Width = 150;
             // 
-            // Column2
+            // None1
             // 
-            this.Column2.HeaderText = "Column2";
-            this.Column2.MinimumWidth = 6;
-            this.Column2.Name = "Column2";
-            this.Column2.ReadOnly = true;
-            this.Column2.Width = 50;
+            this.None1.HeaderText = "Column2";
+            this.None1.MinimumWidth = 6;
+            this.None1.Name = "None1";
+            this.None1.ReadOnly = true;
+            this.None1.Width = 50;
             // 
-            // Column3
+            // TubeB
             // 
-            this.Column3.HeaderText = "Column3";
-            this.Column3.ImageLayout = System.Windows.Forms.DataGridViewImageCellLayout.Zoom;
-            this.Column3.MinimumWidth = 6;
-            this.Column3.Name = "Column3";
-            this.Column3.ReadOnly = true;
-            this.Column3.Width = 150;
+            this.TubeB.HeaderText = "Column3";
+            this.TubeB.ImageLayout = System.Windows.Forms.DataGridViewImageCellLayout.Zoom;
+            this.TubeB.MinimumWidth = 6;
+            this.TubeB.Name = "TubeB";
+            this.TubeB.ReadOnly = true;
+            this.TubeB.Width = 150;
             // 
-            // Column4
+            // None2
             // 
-            this.Column4.HeaderText = "Column4";
-            this.Column4.MinimumWidth = 6;
-            this.Column4.Name = "Column4";
-            this.Column4.ReadOnly = true;
-            this.Column4.Width = 50;
+            this.None2.HeaderText = "Column4";
+            this.None2.MinimumWidth = 6;
+            this.None2.Name = "None2";
+            this.None2.ReadOnly = true;
+            this.None2.Width = 50;
             // 
-            // Column5
+            // TubeC
             // 
-            this.Column5.HeaderText = "Column5";
-            this.Column5.ImageLayout = System.Windows.Forms.DataGridViewImageCellLayout.Zoom;
-            this.Column5.MinimumWidth = 6;
-            this.Column5.Name = "Column5";
-            this.Column5.ReadOnly = true;
-            this.Column5.Width = 150;
+            this.TubeC.HeaderText = "Column5";
+            this.TubeC.ImageLayout = System.Windows.Forms.DataGridViewImageCellLayout.Zoom;
+            this.TubeC.MinimumWidth = 6;
+            this.TubeC.Name = "TubeC";
+            this.TubeC.ReadOnly = true;
+            this.TubeC.Width = 150;
             // 
             // GameForm
             // 
@@ -270,8 +278,7 @@
             this.Controls.Add(this.menuGame);
             this.MainMenuStrip = this.menuGame;
             this.Name = "GameForm";
-            this.Text = "game";
-            this.Load += new System.EventHandler(this.GameForm_Load);
+            this.Text = "игровое поле";
             this.menuGame.ResumeLayout(false);
             this.menuGame.PerformLayout();
             this.panelWin.ResumeLayout(false);
@@ -301,10 +308,10 @@
         private System.Windows.Forms.Button buttonMenu;
         private System.Windows.Forms.Label labelResult;
         private System.Windows.Forms.DataGridView dataGridViewTubes;
-        private System.Windows.Forms.DataGridViewImageColumn Column1;
-        private System.Windows.Forms.DataGridViewImageColumn Column2;
-        private System.Windows.Forms.DataGridViewImageColumn Column3;
-        private System.Windows.Forms.DataGridViewImageColumn Column4;
-        private System.Windows.Forms.DataGridViewImageColumn Column5;
+        private System.Windows.Forms.DataGridViewImageColumn TubeA;
+        private System.Windows.Forms.DataGridViewImageColumn None1;
+        private System.Windows.Forms.DataGridViewImageColumn TubeB;
+        private System.Windows.Forms.DataGridViewImageColumn None2;
+        private System.Windows.Forms.DataGridViewImageColumn TubeC;
     }
 }

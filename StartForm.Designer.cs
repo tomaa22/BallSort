@@ -46,6 +46,7 @@
             this.buttonPlay.TabIndex = 1;
             this.buttonPlay.Text = "Играть";
             this.buttonPlay.UseVisualStyleBackColor = false;
+            this.buttonPlay.Click += new System.EventHandler(this.buttonPlay_Click);
             // 
             // buttonRules
             // 
@@ -57,6 +58,7 @@
             this.buttonRules.TabIndex = 2;
             this.buttonRules.Text = "Правила";
             this.buttonRules.UseVisualStyleBackColor = false;
+            this.buttonRules.Click += new System.EventHandler(this.buttonRules_Click);
             // 
             // buttonExit
             // 
@@ -68,6 +70,7 @@
             this.buttonExit.TabIndex = 3;
             this.buttonExit.Text = "Выход";
             this.buttonExit.UseVisualStyleBackColor = false;
+            this.buttonExit.Click += new System.EventHandler(this.buttonExit_Click);
             // 
             // pictureBoxName
             // 
@@ -92,7 +95,7 @@
             this.Controls.Add(this.buttonRules);
             this.Controls.Add(this.buttonPlay);
             this.Name = "StartForm";
-            this.Text = "start";
+            this.Text = "главное меню";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxName)).EndInit();
             this.ResumeLayout(false);
 
